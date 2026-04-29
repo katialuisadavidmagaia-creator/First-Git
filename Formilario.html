@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Formulario</title>
+</head>
+<body>
+    <h1>Formulario Aqui</h1>
+
+    <form  action="arquivo.php" method="get">
+        <!--LEGENDA PARA NOME-->
+        <label for="campo_nome">Nome:</label>
+
+        <!--CAMPO INPUT DO TYPE TEXT-->
+      <input id="campo_nome" type="text" placeholder="Digite o seu nome aqui">
+      <br><br>
+
+         <!--LEGENDA PARA SOBRENOME-->
+       <label for="campo_Sobrenome">Sobrenome:</label>
+
+       <!--CAMPO INPUT DO TYPE TEXT-->
+      <input id="campo_Sobrenome" type="text" placeholder="Digite o seu apelido aqui">
+      <br><br>
+
+      <!--LEGENDA PARA SENHA-->
+       <label for="campo_Senha">Senha:</label>
+
+       <!--CAMPO INPUT DO TYPE PASSWORD-->
+      <input id="campo_Senha" type="password" placeholder="Digite a sua senha aqui">
+      <br><br>
+
+      <!--LEGENDA PARA EMAIL-->
+          <label for="campo_Email">Email:</label>
+
+      <!--CAMPO INPUT DO TYPE EMAIL-->
+      <input id="campo_Email" type="Email" placeholder="Digite o seu Email aqui"><br>
+        
+      
+    <h2>Animal de Estimacao</h2>
+    <input type="radio" id="cat" name="animal" value="gato"><label for="cat">Gato</label><br>
+
+    <h2>O que voce tem em casa?</h2>
+     <input  id="Item1" type="checkbox" name="item1" value="TV">
+     <label for="item1">TV</label><br>
+
+     <input  id="Item2" type="checkbox" name="item2" value="Chaleira">
+     <label for="item2">Chaleira</label><br>
+    
+     <input  id="Item3" type="checkbox" name="item3" value="Mala">
+     <label for="item3">Mala</label><br>
+
+     <h2>Escolha uma cor</h2>
+     <select>
+        <option selected disabled value="">Selecione uma cor</option>
+    </option>
+        <option value="Azul">Azul</option>
+    </option>
+    <option value="Vermelho">Vermelho</option>
+    <option value="Branco">Branco</option>
+    <option value="Amarelo">Amarelo</option>
+    <option value="Preto">Preto</option>
+    <option value="Castanho">Castanho</option>
+     </select>
+     <br>
+
+     <h2>Digite a sua mensagem:</h2><br>
+
+     <textarea name="mensagem"   placeholder="Digite aqui o seu desabafo" rows="8" cols="55"></textarea>
+
+     <br><br>
+
+      <!--CAMPO INPUT DO TYPE SUBMIT-->
+      <input type="submit" value="Enviar formulario">
+    <hr><br>
+    <a href="index.html">Voltar a pagina principal</a>
+</body>
+</html>
